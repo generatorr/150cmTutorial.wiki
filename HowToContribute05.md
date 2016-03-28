@@ -1,4 +1,9 @@
+# Wie man zu 150cm.de beitragen kann
+
+##  Schritt für Schritt
 ### 5. Die Änderung zurück nach github bringen 
+
+[[Inhalt|HowToContribute]] - [[Vorheriges Kapitel|HowToContribute04]] 
 
 Wechsle nun wieder zum Programm "GitHub Desktop". Im oberen Bereich erscheint nun "1 uncommitted change" - klicke darauf.
 
@@ -25,7 +30,5 @@ Dies teilt dem Inhaber des Original-Repository mit, dass Du etwas interessantes 
 
 [[https://github.com/generatorr/150cmTutorial/blob/master/tutorial/a18.png]]
  
-
-
-
-
+***
+[[Inhalt|HowToContribute]] - [[ Vorheriges Kapitel|HowToContribute04]] 
