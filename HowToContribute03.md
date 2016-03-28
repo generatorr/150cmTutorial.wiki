@@ -1,10 +1,9 @@
 # Wie man zu 150cm.de beitragen kann
 
-##  Teil 3 - Schritt für Schritt
-
-[[Inhalt|HowToContribute]] - [[ Vorheriges Kapitel|HowToContribute02]]- [[ Nächstes Kapitel|HowToContribute04]] 
-
+##  Schritt für Schritt
 ### 3. Das 150cm Repository auf Deinen eigenen Rechner bekommen
+
+[[Inhalt|HowToContribute]] - [[ Vorheriges Kapitel|HowToContribute02]] - [[ Nächstes Kapitel|HowToContribute04]] 
 
 Man kann git und github über die Kommandozeile bedienen. Das ist aber ein bisschen kompliziert; daher: Verwende das Programm "GitHub Desktop", das von github kostenlos angeboten wird.
 
@@ -31,11 +30,5 @@ Nachdem "GitHub Desktop" installiert ist und Du Dich mit Deinem github Useraccou
 [[https://github.com/generatorr/150cmTutorial/blob/master/tutorial/a12.png]]
 
 
-
-
-
-
-
-
- 
-
+***
+[[Inhalt|HowToContribute]] - [[ Vorheriges Kapitel|HowToContribute02]] - [[ Nächstes Kapitel|HowToContribute04]] 
