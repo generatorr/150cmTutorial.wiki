@@ -6,4 +6,4 @@ Inhalt:
 
 * [[Voraussetzungen|HowToContribute01]]
 
-* [[Account in github.com|HowToContribute02]]
+* [[Account in github.com und "fork"|HowToContribute02]]
