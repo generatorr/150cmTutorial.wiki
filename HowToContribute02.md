@@ -1,10 +1,10 @@
 # Wie man zu 150cm.de beitragen kann
 
-##  Teil 2 - Schritt für Schritt
-
-[[Inhalt|HowToContribute]] - [[ Vorheriges Kapitel|HowToContribute01]]- [[ Nächstes Kapitel|HowToContribute03]] 
-
+##  Schritt für Schritt
 ###  1. Account bei [[https://github.com]] anlegen
+
+[[Inhalt|HowToContribute]] - [[ Vorheriges Kapitel|HowToContribute01]] - [[ Nächstes Kapitel|HowToContribute03]] 
+
 
 [[https://github.com/generatorr/150cmTutorial/blob/master/tutorial/a01.png]]
 
@@ -29,3 +29,5 @@ Nun siehst Du das "150cm" Repository unter Deinem Usernamen in github:
 
 [[https://github.com/generatorr/150cmTutorial/blob/master/tutorial/a05.png]]
 
+***
+[[Inhalt|HowToContribute]] - [[ Vorheriges Kapitel|HowToContribute01]] - [[ Nächstes Kapitel|HowToContribute03]] 
