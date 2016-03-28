@@ -1,6 +1,6 @@
 # Wie man zu 150cm.de beitragen kann
 
-## Teil 1 - Voraussetzungen
+## Voraussetzungen
 
 [[Inhalt|HowToContribute]] - [[ Nächstes Kapitel|HowToContribute02]] 
 
@@ -31,3 +31,5 @@
  * Pull-Request
  * Pull
 
+***
+[[Inhalt|HowToContribute]] - [[ Nächstes Kapitel|HowToContribute02]] 
