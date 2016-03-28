@@ -1,0 +1,11 @@
+# Wie man zu 150cm.de beitragen kann
+
+##  Teil 4 - Schritt für Schritt
+
+[[Inhalt|HowToContribute]] - [[ Vorheriges Kapitel|HowToContribute03]] - [[ Nächstes Kapitel|HowToContribute05]] 
+
+### 4. Eine Änderung vornehmen
+
+Nun liegt eine Kopie des Repository auf Deinem Rechner. Es sind ganz normale Dateien, und Du kannst sie bearbeiten und speichern. 
+Für dieses Tutorial verwende ich einen Texteditor, um die Datei "index.html" zu bearbeiten.
+
