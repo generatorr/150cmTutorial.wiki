@@ -26,6 +26,10 @@ Nachdem "GitHub Desktop" installiert ist und Du Dich mit Deinem github Useraccou
 
 [[https://github.com/generatorr/150cmTutorial/blob/master/tutorial/a10.png]]
 
+[[https://github.com/generatorr/150cmTutorial/blob/master/tutorial/a11.png]]
+
+[[https://github.com/generatorr/150cmTutorial/blob/master/tutorial/a12.png]]
+
 
 
 
