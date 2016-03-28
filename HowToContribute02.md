@@ -1,4 +1,8 @@
-##  Schritt für Schritt
+# Wie man zu 150cm.de beitragen kann
+
+##  Teil 2 - Schritt für Schritt
+
+[[Inhalt|HowToContribute]] - [[ Vorheriges Kapitel|HowToContribute01]]- [[ Nächstes Kapitel|HowToContribute03]] 
 
 ###  1. Account bei [[https://github.com]] anlegen
 
